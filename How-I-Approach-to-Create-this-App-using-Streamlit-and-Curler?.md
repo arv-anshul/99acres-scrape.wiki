@@ -1,5 +1,3 @@
-# How I Approach to Create this App using Streamlit and Curler?
-
 ## Introduction
 
 In this documentation, I will guide you through the process of creating a web scraping application using Python and the Streamlit library. The goal of this project is to scrape real estate data from [99acres.com](https://99acres.com/) using their API. I'll share my experiences and the steps I took to create this application, from identifying the API to overcoming challenges like IP blocking. Please note that some specific details, such as replicating API requests, have been omitted for brevity but may be added in future updates to this documentation.
