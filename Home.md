@@ -14,7 +14,7 @@ Feel free to navigate through this documentation to learn how to create your web
 
    - SRP stands for **Sale, Rental and Projects** like properties.
    - You can get this dataset from **Fetch New Properties** page of my Web-App.
-   - See the description [here](<SRP Data Description.md>).
+   - See the description [here](https://github.com/arv-anshul/99acres-scrape/wiki/SRP-Data-Description).
    - You can check the sample of scrapped data [on kaggle](https://kaggle.com/datasets/arvanshul/gurgaon-real-estate-99acres-com).
 
 2. **Facets Datasets**: This is a collection of mappers which are being used for decoding encoded columns present in **SRP dataset**.
