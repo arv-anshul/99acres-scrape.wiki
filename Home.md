@@ -8,4 +8,15 @@ Welcome to the documentation for the 99acres web scraping project. Here, you'll 
 
 Feel free to navigate through this documentation to learn how to create your web scraping application.
 
+## Data Description
+
+1. **SRP Dataset**
+
+   - SRP stands for **Sale, Rental and Projects** like properties.
+   - You can get this dataset from **Fetch New Properties** page of my Web-App.
+   - See the description [here](<SRP Data Description.md>).
+   - You can check the sample of scrapped data [on kaggle](https://kaggle.com/datasets/arvanshul/gurgaon-real-estate-99acres-com).
+
+2. **Facets Datasets**: This is a collection of mappers which are being used for decoding encoded columns present in **SRP dataset**.
+
 [**🔙 Back to Repository**](https://github.com/arv-anshul/99acres-scrape)
